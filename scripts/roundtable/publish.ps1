@@ -1,4 +1,3 @@
-
 [CmdletBinding()]
 param(
     [Parameter(Position = 0, ValueFromRemainingArguments = $true)]
@@ -17,8 +16,18 @@ function Invoke-GitChecked {
         [string] $Step
     )
 
-    $output = & git @GitArguments 2>&1
-    $exitCode = $LASTEXITCODE
+    # Windows PowerShell 5.1 can treat native stderr as a terminating
+    # PowerShell error when ErrorActionPreference is Stop.
+    $previousErrorActionPreference = $ErrorActionPreference
+
+    try {
+        $ErrorActionPreference = "Continue"
+        $output = & git @GitArguments 2>&1
+        $exitCode = $LASTEXITCODE
+    }
+    finally {
+        $ErrorActionPreference = $previousErrorActionPreference
+    }
 
     if ($exitCode -ne 0) {
         $details = ($output | Out-String).Trim()
@@ -143,6 +152,6 @@ try {
     Write-Host "Published successfully."
 }
 catch {
-    Write-Error $_
+    Write-Host "ERROR: $($_.Exception.Message)" -ForegroundColor Red
     exit 1
 }
