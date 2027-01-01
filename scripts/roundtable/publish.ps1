@@ -37,7 +37,9 @@ function Invoke-GitChecked {
         throw "$Step failed with exit code $exitCode."
     }
 
-    return $output
+    # Show Git's messages, but return only stdout so warnings are not parsed as data.
+    $output | Where-Object { $_ -is [System.Management.Automation.ErrorRecord] } | ForEach-Object { Write-Host $_ }
+    return $output | Where-Object { $_ -isnot [System.Management.Automation.ErrorRecord] }
 }
 
 try {
@@ -89,7 +91,7 @@ try {
     }
 
     $changes = @(Invoke-GitChecked -GitArguments @("status", "--short", "--untracked-files=all") -Step "Reading Git status")
-    if ($changes.Count -eq 0) {
+    if ($changes.Count -eq 0 -and $ahead -eq 0) {
         Write-Host "Nothing to publish."
         exit 0
     }
@@ -137,15 +139,17 @@ try {
 
     & git diff --cached --quiet
     $diffExitCode = $LASTEXITCODE
-    if ($diffExitCode -eq 0) {
+    if ($diffExitCode -eq 1) {
+        Invoke-GitChecked -GitArguments @("commit", "-m", $commitMessage) -Step "Creating the commit" | ForEach-Object { Write-Host $_ }
+    }
+    elseif ($diffExitCode -ne 0) {
+        throw "Could not inspect staged changes (exit code $diffExitCode)."
+    }
+    elseif ($ahead -eq 0) {
         Write-Host "The build completed, but there are no staged changes to commit."
         exit 0
     }
-    if ($diffExitCode -ne 1) {
-        throw "Could not inspect staged changes (exit code $diffExitCode)."
-    }
 
-    Invoke-GitChecked -GitArguments @("commit", "-m", $commitMessage) -Step "Creating the commit" | ForEach-Object { Write-Host $_ }
     Invoke-GitChecked -GitArguments @("push", "origin", "main") -Step "Pushing to GitHub" | ForEach-Object { Write-Host $_ }
 
     Write-Host ""
