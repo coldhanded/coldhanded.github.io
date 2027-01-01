@@ -33,14 +33,20 @@ ROLES //
 
 NETWORK DESIGN //
 
-  Bell gateway
-       |
-       v
-  Firelink / OpenWrt
-       |
-       +-- wired devices
-       +-- wireless devices
-       +-- Nexus homelab
+       #[bright-cyan|┌─────────────────┐]
+       #[bright-cyan|│  Bell Gateway   │]
+       #[bright-cyan|└────────┬────────┘]
+                │
+                ▼
+       #[bright-green|┌─────────────────┐]
+       #[bright-green|│ Firelink/OpenWrt│]
+       #[bright-green|└────────┬────────┘]
+                │
+          ┌─────┼─────┐
+          │     │     │
+          ▼     ▼     ▼
+       #[green|WIRED] #[blue|WIRELESS] #[yellow|NEXUS]
+       #[green|DEVICES] #[blue|DEVICES] #[yellow|HOMELAB]
 
 The Bell gateway's wireless network is disabled. Firelink provides a
 single unified wireless network across the 2.4 GHz and 5 GHz radios.
