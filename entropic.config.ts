@@ -349,7 +349,7 @@ export default {
     }
   },
   // Vercel Web Analytics.
-  analytics: false,
+  analytics: true,
   // Web Key Directory: public key discovery by email address.
   wkd: {
     enabled: true,
