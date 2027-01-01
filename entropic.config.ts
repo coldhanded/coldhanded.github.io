@@ -135,7 +135,7 @@ export default {
     // fixed until the next build.
     // Defaults to true. Set false to use items order; local development always
     // uses items order.
-    shuffleOnBuild: true,
+    shuffleOnBuild: false,
     items: [
       {
         label: "Debian",
@@ -153,19 +153,14 @@ export default {
         imageSrc: "/assets/88x31/grapheneos.gif"
       },
       {
-        label: "Internet Archive",
-        href: "https://archive.org/",
-        imageSrc: "/assets/88x31/preserve.gif"
-      },
-      {
         label: "Astro",
         href: "https://astro.build/",
         imageSrc: "/assets/88x31/astro.gif"
       },
       {
-        label: "foobar2000",
-        href: "https://www.foobar2000.org/",
-        imageSrc: "/assets/88x31/foobar2000.gif"
+        label: "Internet Archive",
+        href: "https://archive.org/",
+        imageSrc: "/assets/88x31/preserve.gif"
       },
       {
         label: "Hack the Planet",
@@ -173,14 +168,14 @@ export default {
         imageSrc: "/assets/88x31/hacktheplanet.gif"
       },
       {
-        label: "Half-Life",
-        href: "https://www.half-life.com/",
-        imageSrc: "/assets/88x31/hl.gif"
+        label: "foobar2000",
+        href: "https://www.foobar2000.org/",
+        imageSrc: "/assets/88x31/foobar2000.gif"
       },
       {
-        label: "AniList",
-        href: "https://anilist.co/user/Coldhanded/animelist",
-        imageSrc: "/assets/88x31/anilist.png"
+        label: "Jellyfin",
+        href: "https://jellyfin.org/",
+        imageSrc: "/assets/88x31/jellyfin.gif"
       },
       {
         label: "MAME",
@@ -191,6 +186,16 @@ export default {
         label: "Dreamcast",
         href: "https://web.archive.org/web/20010709083517/http://www.sega.com/sega/index.jhtml",
         imageSrc: "/assets/88x31/dreamcast.png"
+      },
+      {
+        label: "Half-Life",
+        href: "https://www.half-life.com/",
+        imageSrc: "/assets/88x31/hl.gif"
+      },
+      {
+        label: "AniList",
+        href: "https://anilist.co/user/Coldhanded/animelist",
+        imageSrc: "/assets/88x31/anilist.png"
       },
       {
         label: "Steam",
@@ -204,13 +209,8 @@ export default {
       },
       {
         label: "PGP",
-        href: "https://coldhands.net",
+        href: "/assets/pgp/public-key.asc",
         imageSrc: "/assets/88x31/pgp.gif"
-      },
-      {
-        label: "Jellyfin",
-        href: "https://coldhands.net",
-        imageSrc: "/assets/88x31/jellyfin.gif"
       }
     ],
     // Set buttons.artwork to false or use one of these selection objects:
@@ -307,7 +307,7 @@ export default {
       // lower-power devices may use fewer).
       // opacity: random [minimum, maximum] base opacity, e.g. [0.2, 0.5],
       // within 0..1.
-      // pointerScale: mouse/touch interaction strength (0..100; 1 is normal, 0
+      // pointerScale: pointer interaction strength (0..100; 1 is normal, 0
       // removes pointer influence).
       // The following fields go directly in theme.effects.particles, outside
       // pages:
