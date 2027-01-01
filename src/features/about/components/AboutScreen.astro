@@ -1,0 +1,48 @@
+---
+import { effectsConfig } from "@/config/server";
+import { renderAboutPre } from "../rendering/render";
+import "../styles.css";
+
+const aboutHtml = renderAboutPre();
+const glitchConfig = effectsConfig.homeAsciiGlitch.enabled ? JSON.stringify(effectsConfig.homeAsciiGlitch) : undefined;
+---
+
+<section class="textmode-wrap about-wrap mt-line">
+  <pre class="textmode-pre about-pre" set:html={aboutHtml} />
+  <div class="about-image-stage" data-about-image-root data-glitch-config={glitchConfig}>
+    <img
+      class="about-image-layer about-image-base"
+      src="/assets/about/aboutme.webp"
+      alt="About page image"
+      width="500"
+      height="500"
+      loading="eager"
+      decoding="async"
+    />
+    <img
+      class="about-image-layer about-image-glitch about-image-glitch-a"
+      src="/assets/about/aboutme.webp"
+      alt=""
+      width="500"
+      height="500"
+      aria-hidden="true"
+    />
+    <img
+      class="about-image-layer about-image-glitch about-image-glitch-b"
+      src="/assets/about/aboutme.webp"
+      alt=""
+      width="500"
+      height="500"
+      aria-hidden="true"
+    />
+  </div>
+</section>
+
+<script>
+  import { afterPageLoad } from "@/shared/browser/ready";
+  import { initAboutImageGlitch } from "../glitch/controller";
+
+  afterPageLoad(() => {
+    window.setTimeout(initAboutImageGlitch, 1200);
+  });
+</script>

@@ -34,17 +34,17 @@ export default {
   // Site identity. url is an HTTP(S) origin without a subpath, query, or
   // fragment; canonical links, Open Graph, RSS, and sitemap addresses use it.
   site: {
-    url: "https://www.cubeyond.net/",
-    name: "Entropic",
-    description: "Security research, reverse engineering, exploitation notes, and CTF write-ups.",
+    url: "https://coldhands.net/",
+    name: "Cold Hands",
+    description: "Somewhere between a workshop and an archive.",
     // Sharing image: src is a path from public/ (starting with /), or an
     // absolute HTTP(S) URL. width and height are the image dimensions in px.
     // alt conveys the image's meaningful text/content for accessibility.
     // type is the actual image MIME type; omit it if unknown.
     socialImage: {
-      src: "/assets/social/entropic-og.jpg",
-      alt: "Entropic — Research Philes: vulnerability research, reverse engineering, and exploitation notes.",
-      type: "image/jpeg",
+      src: "/assets/social/coldhands-og.png",
+      alt: "Cold Hands — Research Philes: Things I built, broke, fixed, and wrote down.",
+      type: "image/png",
       width: 1200,
       height: 630
     }
@@ -56,49 +56,55 @@ export default {
     itemPrefix: undefined,
     // Home banner: undefined keeps the built-in Entropic art. Use a backtick
     // string for custom multiline art.
-    asciiArt: undefined,
+    asciiArt: ` ▄████▄   ▒█████   ██▓    ▓█████▄  ██░ ██  ▄▄▄       ███▄    █ ▓█████▄   ██████
+▒██▀ ▀█  ▒██▒  ██▒▓██▒    ▒██▀ ██▌▓██░ ██▒▒████▄     ██ ▀█   █ ▒██▀ ██▌▒██    ▒
+▒▓█    ▄ ▒██░  ██▒▒██░    ░██   █▌▒██▀▀██░▒██  ▀█▄  ▓██  ▀█ ██▒░██   █▌░ ▓██▄
+▒▓▓▄ ▄██▒▒██   ██░▒██░    ░▓█▄   ▌░▓█ ░██ ░██▄▄▄▄██ ▓██▒  ▐▌██▒░▓█▄   ▌  ▒   ██▒
+▒ ▓███▀ ░░ ████▓▒░░██████▒░▒████▓ ░▓█▒░██▓ ▓█   ▓██▒▒██░   ▓██░░▒████▓ ▒██████▒▒
+░ ░▒ ▒  ░░ ▒░▒░▒░ ░ ▒░▓  ░ ▒▒▓  ▒  ▒ ░░▒░▒ ▒▒   ▓▒█░░ ▒░   ▒ ▒  ▒▒▓  ▒ ▒ ▒▓▒ ▒ ░
+  ░  ▒     ░ ▒ ▒░ ░ ░ ▒  ░ ░ ▒  ▒  ▒ ░▒░ ░  ▒   ▒▒ ░░ ░░   ░ ▒░ ░ ▒  ▒ ░ ░▒  ░ ░
+░        ░ ░ ░ ▒    ░ ░    ░ ░  ░  ░  ░░ ░  ░   ▒      ░   ░ ░  ░ ░  ░ ░  ░  ░
+░ ░          ░ ░      ░  ░   ░     ░  ░  ░      ░  ░         ░    ░          ░
+░                          ░                                    ░`,
     sections: [
       {
         title: "TL;DR",
         items: [
           {
-            label: "Cybersecurity enthusiast. Idealist. Purist."
+            label: "Things I built, broke, fixed, and wrote down."
           },
           {
-            label: "Offensive Security Researcher @RaptX",
-            // Link only this part of label; omit to link the whole text.
-            linkLabel: "@RaptX",
-            href: "https://raptx.org/",
+            label: "About",
+            href: "/about/"
+          },
+          {
+            label: "GitHub",
+            linkLabel: "@coldhanded",
+            href: "https://github.com/coldhanded",
             external: true
-          },
-          {
-            label: "Vulnerability disclosures",
-            href: "/cves/"
           }
         ]
       },
       {
-        title: "Philes",
-        // include/exclude: volume number arrays; sort: "asc"/"desc".
+        title: "PHILES",
         volumes: {
+          include: [0, 1, 2],
           sort: "asc",
           showEmpty: false
         }
       },
       {
-        title: "Fields",
+        title: "COMMS",
         items: [
           {
-            label: "Binary Exploitation"
+            label: "Memos",
+            href: "https://wall.coldhands.net/",
+            external: true
           },
           {
-            label: "Windows Security"
-          },
-          {
-            label: "IoT Security"
-          },
-          {
-            label: "Automation"
+            label: "Mail: sysop@coldhands.net",
+            linkLabel: "sysop@coldhands.net",
+            href: "mailto:sysop@coldhands.net"
           }
         ]
       }
@@ -132,99 +138,79 @@ export default {
     shuffleOnBuild: true,
     items: [
       {
-        label: "cubeyond.net",
-        href: "https://cubeyond.net/",
-        imageSrc: "/assets/88x31/button.gif"
+        label: "Debian",
+        href: "https://www.debian.org/distrib/",
+        imageSrc: "/assets/88x31/powered-by-debian.gif"
       },
       {
-        label: "nikolan",
-        href: "https://nikolan.xyz/",
-        imageSrc: "https://nikolan.net/resources/88x31s/button.png"
+        label: "Tailscale",
+        href: "https://tailscale.com/",
+        imageSrc: "/assets/88x31/tailscale.gif"
       },
       {
-        label: "0xStrawHat",
-        href: "https://0xstrawhat.tech/",
-        imageSrc: "https://0xstrawhat.tech/images/buttons/strawhat.gif"
+        label: "GrapheneOS",
+        href: "https://grapheneos.org/",
+        imageSrc: "/assets/88x31/grapheneos.gif"
       },
       {
-        label: "GitHub",
-        href: "https://github.com/CuB3y0nd",
-        imageSrc: "/assets/88x31/github.png"
+        label: "Internet Archive",
+        href: "https://archive.org/",
+        imageSrc: "/assets/88x31/preserve.gif"
       },
       {
-        label: "E-mail",
-        href: "mailto:root@cubeyond.net",
-        imageSrc: "/assets/88x31/email.gif"
+        label: "Astro",
+        href: "https://astro.build/",
+        imageSrc: "/assets/88x31/astro.gif"
       },
       {
-        label: "MyAnimeList",
-        href: "https://myanimelist.net/animelist/CuB3y0nd",
-        imageSrc: "/assets/88x31/myanimelist.png"
+        label: "foobar2000",
+        href: "https://www.foobar2000.org/",
+        imageSrc: "/assets/88x31/foobar2000.gif"
       },
       {
-        label: "Last.fm",
-        href: "https://www.last.fm/user/CuB3y0nd",
-        imageSrc: "/assets/88x31/lastfm.png"
+        label: "Hack the Planet",
+        href: "https://hackers-1995.vercel.app/",
+        imageSrc: "/assets/88x31/hacktheplanet.gif"
       },
       {
-        label: "Discord",
-        copyText: "CuB3y0nd#6307",
-        imageSrc: "/assets/88x31/discord.gif"
+        label: "Half-Life",
+        href: "https://www.half-life.com/",
+        imageSrc: "/assets/88x31/hl.gif"
       },
       {
-        label: "IDA",
-        href: "https://auth.lol/",
-        imageSrc: "/assets/88x31/ida.png"
+        label: "AniList",
+        href: "https://anilist.co/user/Coldhanded/animelist",
+        imageSrc: "/assets/88x31/anilist.png"
+      },
+      {
+        label: "MAME",
+        href: "https://www.mamedev.org/",
+        imageSrc: "/assets/88x31/mame.gif"
+      },
+      {
+        label: "Dreamcast",
+        href: "https://web.archive.org/web/20010709083517/http://www.sega.com/sega/index.jhtml",
+        imageSrc: "/assets/88x31/dreamcast.png"
       },
       {
         label: "Steam",
-        href: "https://steamcommunity.com/id/CuB3y0nd/",
+        href: "https://steamcommunity.com/id/coldfuckinghands",
         imageSrc: "/assets/88x31/steam.gif"
       },
       {
-        label: "Minecraft",
-        href: "https://namemc.com/profile/EFLAGS.1",
-        imageSrc: "/assets/88x31/minecraft.png"
+        label: "Discord",
+        copyText: "coldhands",
+        imageSrc: "/assets/88x31/discord.gif"
       },
       {
-        label: "PGP public key",
-        href: "/assets/pgp/public-key.asc",
+        label: "PGP",
+        href: "https://coldhands.net",
         imageSrc: "/assets/88x31/pgp.gif"
       },
       {
-        label: "Gentoo",
-        href: "https://www.gentoo.org/",
-        imageSrc: "/assets/88x31/gentoo.gif"
-      },
-      {
-        label: "Neovim",
-        href: "https://neovim.io/",
-        imageSrc: "/assets/88x31/neovim.gif"
-      },
-      {
-        label: "Portal",
-        href: "https://www.thinkwithportals.com/",
-        imageSrc: "/assets/88x31/portal.png"
-      },
-      {
-        label: "Rust",
-        href: "https://rust-lang.org/",
-        imageSrc: "/assets/88x31/rust.gif"
-      },
-      {
-        label: "Memos",
-        href: "https://memos.cubeyond.net/",
-        imageSrc: "/assets/88x31/memos.gif"
-      },
-      {
-        label: "Ko-fi",
-        href: "https://ko-fi.com/cub3y0nd",
-        imageSrc: "/assets/88x31/ko-fi.png"
-      },
-      {
-        label: "RSS",
-        href: "https://www.cubeyond.net/rss.xml",
-        imageSrc: "/assets/88x31/rss.png"
+        label: "Jellyfin",
+        href: "https://coldhands.net",
+        imageSrc: "/assets/88x31/jellyfin.gif"
       }
     ],
     // Set buttons.artwork to false or use one of these selection objects:
@@ -256,7 +242,7 @@ export default {
       mode: "daily",
       // For mode: "daily" (required). IANA time zone defining the day boundary,
       // e.g. "UTC".
-      timeZone: "Asia/Shanghai",
+      timeZone: "America/Toronto",
       // For mode: "daily" or "interval". A non-empty string; changing it
       // produces a different schedule.
       seed: "entropic-artwork-v1",
@@ -289,12 +275,18 @@ export default {
       // particleVolume/particleVolumeGlow (volume pages),
       // particlePage/particlePageGlow (articles).
       colors: {
-        background: undefined,
-        homeBackground: undefined,
-        foreground: undefined,
-        link: undefined,
-        linkHover: undefined,
-        linkHoverBackground: undefined
+        background: "#1c1c1c",
+        homeBackground: "#1c1c1c",
+        foreground: "#fefefe",
+        link: "#93ffd7",
+        linkHover: "#c7ffe9",
+        linkHoverBackground: "#153329",
+        particleHome: "#6f8f84",
+        particleHomeGlow: "#3a4a45",
+        particlePage: "#6f8f84",
+        particlePageGlow: "#3a4a45",
+        particleVolume: "#6f8f84",
+        particleVolumeGlow: "#3a4a45"
       }
     },
     // Optional theme.textmode is a sibling of appearance and effects:
@@ -357,12 +349,12 @@ export default {
     }
   },
   // Vercel Web Analytics.
-  analytics: true,
+  analytics: false,
   // Web Key Directory: public key discovery by email address.
   wkd: {
     enabled: true,
     // Must match an email UID in the public key; its domain sets the WKD URL.
-    email: "root@cubeyond.net",
+    email: "sysop@coldhands.net",
     // Repository-relative PUBLIC key export (not a private key). Changes
     // require a rebuild.
     publicKeyPath: "public/assets/pgp/public-key.asc"
@@ -377,160 +369,60 @@ export default {
   // lines, or [] to hide it.
   volumes: {
     "0": {
-      title: "Security Research",
+      title: "[ Projects ]",
       decoration: "circuit",
-      listLabel: "Volume 0 - Security Research",
+      subtitle: "",
+      listLabel: "Volume 0 - Projects",
+      entryPrefix: "P",
       phileSort: {
         by: "order",
         direction: "asc"
       },
       postscript: [
-        "  ──[ 0x51 ]─────────────────────────────────────────────────────────────────//───",
+        "  ──[ EOF ]──────────────────────────────────────────────────────────────────//───",
         "",
-        "  What is this unseen flame of darkness whose sparks are the stars?",
+        "  Focus is a matter of deciding what things",
+        "  you're not going to do.",
         "",
-        "  Tagore, Stray Birds"
+        "  - John Carmack"
       ]
     },
     "1": {
-      title: "Historical Philes",
+      title: "[ Notes ]",
       decoration: "archive",
-      listLabel: "Volume 1 - Historical Philes",
+      subtitle: "",
+      listLabel: "Volume 1 - Notes",
+      entryPrefix: "N",
+      phileSort: {
+        by: "date",
+        direction: "desc"
+      },
       postscript: [
         "  ──[ EOF ]──────────────────────────────────────────────────────────────────//───",
         "",
-        "  Life can only be understood backwards;",
-        "  but it must be lived forwards.",
+        "  I do not always know what I want, but I do know",
+        "  what I don't want.",
         "",
-        "  Søren Kierkegaard"
-      ],
-      phileSort: {
-        by: "date",
-        direction: "desc"
-      },
-      entryPrefix: "A"
+        "  - Stanley Kubrick"
+      ]
     },
     "2": {
-      title: "Year-End Wrap-ups",
-      decoration: { kind: "study", calendar: { month: 12, day: 31 } },
+      title: "[ Year-End Wrap-ups ]",
+      decoration: {
+        kind: "study",
+        calendar: {
+          month: 12,
+          day: 31
+        }
+      },
+      subtitle: "",
       listLabel: "Volume 2 - Year-End Wrap-ups",
-      postscript: [
-        "  ──[ 0x146 ]────────────────────────────────────────────────────────────────//───",
-        "",
-        "  Let this be my last word,",
-        "  that I trust in thy love.",
-        "",
-        "  Tagore, Stray Birds"
-      ],
+      entryLabel: "year",
       phileSort: {
         by: "date",
         direction: "desc"
       },
-      entryLabel: "year"
-    },
-    "3": {
-      title: "Chromatic Philes",
-      decoration: "prism",
-      listLabel: "Volume 3 - Chromatic Philes",
-      postscript: [
-        "  ──[ SGR ]──────────────────────────────────────────────────────────────────//───",
-        "",
-        "  Color is only another byte of pressure",
-        "  applied to a line that was already executable.",
-        "",
-        "  Entropic notes"
-      ],
-      phileSort: {
-        by: "date",
-        direction: "desc"
-      },
-      entryPrefix: "C"
+      postscript: ["  ──[ EOF ]──────────────────────────────────────────────────────────────────//───"]
     }
-  },
-  cves: {
-    enabled: true,
-    // Space between each recipient and period, measured in the shared text line height.
-    // 0 = no extra gap; 0.5 = half a line (7px at the default Gohu 14px); 1 = a full line.
-    // Defaults to 0.5. Accepts numbers from 0 to 2, including fractions.
-    recognitionPeriodGapLines: 0.5,
-    // Add or remove recognition records here; [] shows CVEs alone.
-    // enabled: false hides one record without deleting it or affecting CVE counts.
-    // title, organization, recipient, period, and href control the displayed text and link.
-    // year uses the program's year label; id creates /cves/#recognition-<id>.
-    recognitions: [
-      {
-        enabled: true,
-        id: "msrc-2027",
-        year: 2027,
-        organization: "MSRC",
-        title: "MSRC Special Mention",
-        recipient: "Jiaqi Miao (@CuB3y0nd)",
-        period: "Jul '26 – Jun '27",
-        href: "https://msrc.microsoft.com/special-mention"
-      }
-    ],
-    // id: unique CVE-YYYY-NNNN; title: description. The timeline year comes from id.
-    records: [
-      {
-        id: "CVE-2024-25817",
-        title: "eza Heap Buffer Overflow via .git Metadata"
-      },
-      {
-        id: "CVE-2025-60939",
-        title: "Spotify Client Denial of Service"
-      },
-      {
-        id: "CVE-2026-56113",
-        title: "dhcpcd Heap Use-After-Free in dhcp6_deprecateaddrs via DHCPv6 RENEW"
-      },
-      {
-        id: "CVE-2026-56114",
-        title: "dhcpcd Stack Out-of-Bounds Write in dhcp6_makemessage()"
-      },
-      {
-        id: "CVE-2026-56116",
-        title: "dhcpcd Memory Leak DoS via IPv6 Router Advertisement Handling"
-      },
-      {
-        id: "CVE-2026-56117",
-        title: "dhcpcd Heap Use-After-Free via Control Socket Handling"
-      },
-      {
-        id: "CVE-2026-58458",
-        title: "Don't Starve Together Public Lobby world_gen_data Client DoS"
-      },
-      {
-        id: "CVE-2026-58459",
-        title: "GPSd gpsprof gnuplot Command Injection via GPS Metadata"
-      },
-      {
-        id: "CVE-2026-61702",
-        title: "cups Root-side Banner File Disclosure"
-      },
-      {
-        id: "CVE-2026-60122",
-        title: "GPSd gpsprof Code Injection via SKY.satellites used Field"
-      },
-      {
-        id: "CVE-2026-65601",
-        title: "Traefik before 3.7.7 Namespace Confusion via HTTPRoute ExtensionRef"
-      },
-      {
-        id: "CVE-2026-65602",
-        title: "Traefik before 3.6.23 IngressRouteTCP ServersTransport Namespace Bypass"
-      },
-      {
-        id: "CVE-2026-77395",
-        title: "stargz remote snapshots RCE via image cache poisoning"
-      },
-      {
-        id: "CVE-2023-39536",
-        title: "IEI PUZZLE BIOS - AMI Ofbd SWSMI span validation"
-      },
-      {
-        id: "CVE-2026-103971",
-        title: "libgit2 workdir apply symlink escape to hook execution"
-      }
-    ]
   }
 } as const satisfies EntropicConfig;

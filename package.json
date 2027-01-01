@@ -1,8 +1,8 @@
 {
-  "name": "entropic",
+  "name": "coldhands",
   "version": "0.1.0",
   "private": true,
-  "description": "A retro textmode blog theme for purists.",
+  "description": "Personal website and project archive.",
   "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@12.3.4",

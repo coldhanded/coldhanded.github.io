@@ -1,0 +1,61 @@
+---
+title: "An Unexpected Piece of Xbox History"
+date: 2026-12-26
+---
+
+INTRODUCTION //
+
+I've owned my original 1.0 Xbox since childhood. It's one of those
+things I held onto over the years without really giving much thought to
+what's going on inside it.
+
+I knew my older brother had it modded at some point, but I never knew
+exactly what had been done. I always assumed it was a standard modchip
+installation.
+
+And holy shit was I wrong.
+
+IT GOES DEEPER //
+
+While I was taking it apart and restoring it, I didn't see a modchip
+anywhere or any kind of custom wiring until I flipped over the board.
+
+Mounted to the underside was a bare IC and a spaghetti mess of tiny
+wires installed using what's known as a "dead-bug" technique. Basically,
+the chip is mounted upside down, leaving its legs exposed so they can be
+wired directly to the motherboard.
+
+Someone had soldered 29 individual wires to the chip, routing each one
+to a different connection point on the motherboard. No modchip PCB, no
+neat little installation board, just a bare IC and a bunch of wires.
+
+Whoever installed this had the patience of a saint.
+
+After doing a bit of digging, I was able to identify it as an "OwnMod",
+also commonly known as the "29-wire mod."
+
+It was an early method of replacing the Xbox's onboard BIOS, before
+LPC-based modchips became commonplace. Essentially, it bypasses the
+stock BIOS and uses the external chip to load a custom BIOS instead.
+
+The console boots an Xecuter2 BIOS, version 4976.02, which I have backed
+up along with the EEPROM and the files on the HDD.
+
+Luckily, the original onboard TSOP is still installed. Whether it still
+contains the stock BIOS is something I'll need to investigate before
+attempting to restore it.
+
+BUT IF IT WORKS AND PLAYS BACKUPS WHO CARES? //
+
+Well, the main issue with the OwnMod is its limitations. The BIOS
+doesn't provide the larger drive support I'd want for a modern HDD
+upgrade, so I'd need to investigate other BIOS options before moving
+away from the old 80GB ATA drive.
+
+So I got my hands on another 1.0 Xbox that's actually in better
+condition, which I plan on fully restoring, including a full recap and a
+modern modchip install. I'm also considering salvaging the RAM chips
+from my original board to upgrade the second one to 128MB.
+
+I opened this thing up to give it a little maintenance. Apparently, I
+also opened up a 20 year old mystery and a rabbit hole of Xbox modding.

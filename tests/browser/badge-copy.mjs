@@ -3,7 +3,7 @@ import { baseUrl, browserName, launchBrowser, stubExternalResources } from "./su
 
 const browser = await launchBrowser();
 const errors = [];
-const expectedText = "CuB3y0nd#6307";
+const expectedText = "coldhands";
 
 try {
   for (const touch of [false, true]) {

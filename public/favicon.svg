@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <title>Entropic</title>
-  <rect width="32" height="32" fill="#0a0b11" />
-  <path
-    fill="#c5fbe6"
-    d="M11 2 15 4 25 3 22 8H14L12 14 20 13 23 10 21 18H12V24L20 23 29 18 25 26 10 30 5 27 8 23V10L6 8Z"
-  />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Chrono Trigger hand cursor pixel art">
+  <title>Chrono Trigger hand cursor</title>
+  <path fill="#2c2c2c" d="M6,4h9v1H6z M4,5h2v1H4z M15,5h1v1H15z M0,6h2v1H0z M3,6h1v1H3z M15,6h1v1H15z M0,7h1v1H0z M2,7h1v1H2z M14,7h1v1H14z M0,8h1v1H0z M10,8h4v1H10z M0,9h1v1H0z M11,9h1v1H11z M0,10h1v1H0z M11,10h1v1H11z M0,11h1v1H0z M11,11h1v1H11z M0,12h1v1H0z M11,12h1v1H11z M0,13h1v1H0z M2,13h1v1H2z M10,13h1v1H10z M0,14h2v1H0z M3,14h1v1H3z M9,14h1v1H9z M4,15h5v1H4z"/>
+  <path fill="#6c6464" d="M6,5h1v1H6z M13,5h2v1H13z M4,6h4v1H4z M13,6h2v1H13z M1,7h1v1H1z M3,7h1v1H3z M7,7h7v1H7z M2,8h1v1H2z M8,8h2v1H8z M2,9h1v1H2z M8,9h1v1H8z M2,10h1v1H2z M5,10h1v1H5z M8,10h1v1H8z M2,11h1v1H2z M5,11h1v1H5z M8,11h1v1H8z M2,12h1v1H2z M5,12h3v1H5z M10,12h1v1H10z M1,13h1v1H1z M3,13h4v1H3z M4,14h5v1H4z"/>
+  <path fill="#ffffff" d="M7,5h6v1H7z M8,6h5v1H8z M4,7h3v1H4z M1,8h1v1H1z M3,8h5v1H3z M1,9h1v1H1z M3,9h5v1H3z M9,9h2v1H9z M1,10h1v1H1z M3,10h2v1H3z M6,10h2v1H6z M9,10h2v1H9z M1,11h1v1H1z M3,11h2v1H3z M6,11h2v1H6z M9,11h2v1H9z M1,12h1v1H1z M3,12h2v1H3z M8,12h2v1H8z M7,13h3v1H7z"/>
 </svg>

@@ -157,7 +157,7 @@ try {
     });
   });
   await copyButton.press("Enter");
-  await page.waitForFunction(() => window.copiedText === "CuB3y0nd#6307");
+  await page.waitForFunction(() => window.copiedText === "coldhands");
   assert.equal(await page.locator(".badge-copy-status").textContent(), "Copied!");
 
   // An open manual-copy dialog must survive the day changing in a hidden tab.
@@ -229,7 +229,7 @@ try {
   assert.ok((await fallback.locator(".badge-artwork").getAttribute("src")).includes("nagara-nozomi"));
   assert.ok(await fallback.locator(".badge-artwork").isVisible());
   await fallback.getByRole("button", { name: "Copy Discord", exact: true }).click();
-  assert.equal(await fallback.locator(".badge-copy-dialog:popover-open textarea").inputValue(), "CuB3y0nd#6307");
+  assert.equal(await fallback.locator(".badge-copy-dialog:popover-open textarea").inputValue(), "coldhands");
   await noScript.close();
   console.log(
     `PASS ${browserName}: cross-time-zone consistency, history restoration and focus, no-JavaScript fallback`
