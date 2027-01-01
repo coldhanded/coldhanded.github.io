@@ -1,0 +1,192 @@
+{
+  "version": "2.0.0",
+  "inputs": [
+    {
+      "id": "roundtableNoteTitle",
+      "type": "promptString",
+      "description": "Note title",
+      "default": ""
+    },
+    {
+      "id": "roundtableNoteCategory",
+      "type": "pickString",
+      "description": "Note category",
+      "options": [
+        "hardware",
+        "linux",
+        "miscellaneous",
+        "networking",
+        "privacy-and-security",
+        "software"
+      ]
+    },
+    {
+      "id": "roundtableProjectTitle",
+      "type": "promptString",
+      "description": "Project title",
+      "default": ""
+    },
+    {
+      "id": "roundtableCommitMessage",
+      "type": "promptString",
+      "description": "Commit message",
+      "default": ""
+    }
+  ],
+  "tasks": [
+    {
+      "label": "Roundtable: New note",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/scripts/roundtable/new-note.ps1",
+        "-Title",
+        "${input:roundtableNoteTitle}",
+        "-Category",
+        "${input:roundtableNoteCategory}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable: New project",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/scripts/roundtable/new-project.ps1",
+        "-Title",
+        "${input:roundtableProjectTitle}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable: Preview",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}/corepack-shims/pnpm.cmd",
+      "args": [
+        "dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable: Publish",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/scripts/roundtable/publish.ps1",
+        "-Message",
+        "${input:roundtableCommitMessage}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable (Bonewheel): New note",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/scripts/roundtable/new-note.sh",
+        "${input:roundtableNoteTitle}",
+        "${input:roundtableNoteCategory}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable (Bonewheel): New project",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/scripts/roundtable/new-project.sh",
+        "${input:roundtableProjectTitle}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable (Bonewheel): Preview",
+      "type": "process",
+      "command": "pnpm",
+      "args": [
+        "dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Roundtable (Bonewheel): Publish",
+      "type": "process",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/scripts/roundtable/publish.sh",
+        "${input:roundtableCommitMessage}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}
