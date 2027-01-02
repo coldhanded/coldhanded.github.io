@@ -7,7 +7,7 @@ type Props = { badge: SiteBadge; hasOverlap: boolean };
 const { badge, hasOverlap } = Astro.props;
 const isCopy = badge.copyText !== undefined;
 const Action = isCopy ? "button" : "a";
-const href = badge.href === undefined ? undefined : safeUrl(badge.href);
+const href = badge.href === undefined ? undefined : safeUrl(badge.href, "link", { allowSteam: true });
 const opensTab = href !== undefined && /^(?:https?:)?\/\//i.test(href);
 const imageSrc = safeUrl(badge.imageSrc, "image");
 const copyDialogId = isCopy ? `badge-copy-${crypto.randomUUID()}` : undefined;

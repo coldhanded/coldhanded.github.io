@@ -138,9 +138,9 @@ export default {
     shuffleOnBuild: false,
     items: [
       {
-        label: "Debian",
-        href: "https://www.debian.org/distrib/",
-        imageSrc: "/assets/88x31/powered-by-debian.gif"
+        label: "coldhands",
+        href: "https://coldhands.net",
+        imageSrc: "/assets/88x31/coldhands.png"
       },
       {
         label: "Tailscale",
@@ -153,9 +153,9 @@ export default {
         imageSrc: "/assets/88x31/grapheneos.gif"
       },
       {
-        label: "Astro",
-        href: "https://astro.build/",
-        imageSrc: "/assets/88x31/astro.gif"
+        label: "Right to Repair",
+        href: "https://www.canrepair.ca/",
+        imageSrc: "/assets/88x31/repair.jpg"
       },
       {
         label: "Internet Archive",
@@ -189,7 +189,7 @@ export default {
       },
       {
         label: "Half-Life",
-        href: "https://www.half-life.com/",
+        href: "steam://launch/70",
         imageSrc: "/assets/88x31/hl.gif"
       },
       {

@@ -94,7 +94,7 @@ export function validateConfig(config: ResolvedConfig): void {
     if ((badge.href !== undefined) === (badge.copyText !== undefined)) {
       fail(field, "Provide exactly one action: href (link) or copyText (clipboard text).");
     }
-    if (badge.href !== undefined) at(`${field}.href`, () => safeUrl(badge.href ?? ""));
+    if (badge.href !== undefined) at(`${field}.href`, () => safeUrl(badge.href ?? "", "link", { allowSteam: true }));
     if (badge.copyText !== undefined) nonEmpty(badge.copyText, `${field}.copyText`);
     at(`${field}.imageSrc`, () => safeUrl(badge.imageSrc, "image"));
   });
