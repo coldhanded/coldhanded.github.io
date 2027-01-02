@@ -199,7 +199,7 @@ export default {
       },
       {
         label: "add me on steam",
-        href: "https://steamcommunity.com/id/coldfuckinghands",
+        href: "steam://friends/add/coldfuckinghands",
         imageSrc: "/assets/88x31/steam.gif"
       },
       {
