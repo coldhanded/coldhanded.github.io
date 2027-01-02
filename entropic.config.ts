@@ -138,77 +138,77 @@ export default {
     shuffleOnBuild: false,
     items: [
       {
-        label: "coldhands",
+        label: "take my button",
         href: "https://coldhands.net",
         imageSrc: "/assets/88x31/coldhands.png"
       },
       {
-        label: "Tailscale",
+        label: "my mesh vpn",
         href: "https://tailscale.com/",
         imageSrc: "/assets/88x31/tailscale.gif"
       },
       {
-        label: "GrapheneOS",
+        label: "will never go back to stock",
         href: "https://grapheneos.org/",
         imageSrc: "/assets/88x31/grapheneos.gif"
       },
       {
-        label: "Right to Repair",
+        label: "support the right to repair",
         href: "https://www.canrepair.ca/",
         imageSrc: "/assets/88x31/repair.jpg"
       },
       {
-        label: "Internet Archive",
+        label: "preserve everything",
         href: "https://archive.org/",
         imageSrc: "/assets/88x31/preserve.gif"
       },
       {
-        label: "Hack the Planet",
+        label: "hack the planet!",
         href: "https://hackers-1995.vercel.app/",
         imageSrc: "/assets/88x31/hacktheplanet.gif"
       },
       {
-        label: "foobar2000",
-        href: "https://www.foobar2000.org/",
+        label: "my current foobar2000 theme",
+        href: "https://github.com/ericzhang12111-cell/RhinE",
         imageSrc: "/assets/88x31/foobar2000.gif"
       },
       {
-        label: "Jellyfin",
+        label: "can't live without it",
         href: "https://jellyfin.org/",
         imageSrc: "/assets/88x31/jellyfin.gif"
       },
       {
-        label: "MAME",
+        label: "arcades are dead, mame is forever",
         href: "https://www.mamedev.org/",
         imageSrc: "/assets/88x31/mame.gif"
       },
       {
-        label: "Dreamcast",
+        label: "the greatest console ever released",
         href: "https://web.archive.org/web/20010709083517/http://www.sega.com/sega/index.jhtml",
         imageSrc: "/assets/88x31/dreamcast.png"
       },
       {
-        label: "Half-Life",
+        label: "launch half-life on steam",
         href: "steam://launch/70",
         imageSrc: "/assets/88x31/hl.gif"
       },
       {
-        label: "AniList",
+        label: "check out my anilist",
         href: "https://anilist.co/user/Coldhanded/animelist",
         imageSrc: "/assets/88x31/anilist.png"
       },
       {
-        label: "Steam",
+        label: "add me on steam",
         href: "https://steamcommunity.com/id/coldfuckinghands",
         imageSrc: "/assets/88x31/steam.gif"
       },
       {
-        label: "Discord",
+        label: "add me on discord",
         copyText: "coldhands",
         imageSrc: "/assets/88x31/discord.gif"
       },
       {
-        label: "PGP",
+        label: "my pgp key",
         href: "/assets/pgp/public-key.asc",
         imageSrc: "/assets/88x31/pgp.gif"
       }
