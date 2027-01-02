@@ -239,16 +239,17 @@ export default {
     // preset IDs; omit the field for all presets.
     // An empty presets array is invalid.
     artwork: {
-      mode: "daily",
+      mode: "fixed",
+      preset: "denjiPochitaToast"
       // For mode: "daily" (required). IANA time zone defining the day boundary,
       // e.g. "UTC".
-      timeZone: "America/Toronto",
+      // timeZone: "America/Toronto",
       // For mode: "daily" or "interval". A non-empty string; changing it
       // produces a different schedule.
-      seed: "entropic-artwork-v1",
+      // seed: "entropic-artwork-v1",
       // For mode: "daily", "interval", or "visit". Preset shown without
       // JavaScript; null omits that image.
-      fallback: "nagaraNozomi"
+      // fallback: "nagaraNozomi"
     }
   },
   theme: {
